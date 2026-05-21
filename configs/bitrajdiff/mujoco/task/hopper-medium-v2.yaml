@@ -1,0 +1,5 @@
+env_name: "hopper-medium-v2"
+target_return: 0.7
+w_cfg: 4.4
+horizon: 4
+aug_traj_number: 64000

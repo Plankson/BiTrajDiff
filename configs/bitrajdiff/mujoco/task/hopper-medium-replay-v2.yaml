@@ -1,0 +1,5 @@
+env_name: "hopper-medium-replay-v2"
+target_return: 0.6
+w_cfg: 0.
+horizon: 4
+aug_traj_number: 64000
